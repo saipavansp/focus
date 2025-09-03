@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">focus_application</string>
+    <string name="accessibility_service_description">Monitors foreground apps to enforce discipline gates</string>
+</resources>
+
+
